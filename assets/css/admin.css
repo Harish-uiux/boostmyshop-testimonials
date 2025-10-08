@@ -1,0 +1,201 @@
+/* BoostMyShop Testimonials Admin Styles */
+
+#bms_testimonial_details .form-table th {
+    width: 150px;
+    vertical-align: top;
+    padding-top: 15px;
+}
+
+#bms_testimonial_details .form-table td {
+    padding-top: 10px;
+}
+
+#bms_image_preview {
+    margin-top: 10px;
+}
+
+#bms_image_preview img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.bms-rating-preview {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.bms-rating-preview .star {
+    color: #ffc107;
+    font-size: 16px;
+}
+
+/* Admin columns */
+.column-rating {
+    width: 80px;
+}
+
+.column-company {
+    width: 150px;
+}
+
+.column-category {
+    width: 120px;
+}
+
+/* Meta box styling */
+#bms_testimonial_details .inside {
+    margin: 0;
+    padding: 0;
+}
+
+#bms_testimonial_details .form-table {
+    margin: 0;
+}
+
+#bms_testimonial_details .form-table tr:last-child th,
+#bms_testimonial_details .form-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Button styling */
+#bms_upload_image,
+#bms_remove_image {
+    margin-right: 10px;
+}
+
+#bms_remove_image {
+    color: #a00;
+}
+
+#bms_remove_image:hover {
+    color: #dc3232;
+}
+
+/* Responsive admin */
+@media (max-width: 782px) {
+    #bms_testimonial_details .form-table th,
+    #bms_testimonial_details .form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    #bms_testimonial_details .form-table th {
+        border-bottom: none;
+    }
+}
+/* Existing styles... */
+
+/* Shortcode Usage Styles */
+.bms-shortcode-usage {
+    max-width: 100%;
+}
+
+.bms-shortcode-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
+
+.bms-shortcode-item label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.bms-shortcode-input,
+.bms-shortcode-small {
+    font-family: monospace;
+    font-size: 12px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    background: #fff;
+    margin-right: 5px;
+}
+
+.bms-shortcode-input {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.bms-copy-shortcode {
+    font-size: 11px;
+    height: 24px;
+    line-height: 22px;
+    padding: 0 8px;
+}
+
+.bms-shortcode-help {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e7f3ff;
+    border-left: 4px solid #0073aa;
+}
+
+.bms-shortcode-help h4 {
+    margin-top: 0;
+    color: #0073aa;
+}
+
+.bms-shortcode-help ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.bms-shortcode-help code {
+    background: #fff;
+    padding: 2px 4px;
+    border-radius: 2px;
+    font-size: 11px;
+}
+
+/* Category admin styles */
+.bms-category-shortcode {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bms-lang-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.bms-lang-count {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.bms-language-flag {
+    background: #0073aa;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* Responsive admin */
+@media (max-width: 782px) {
+    .bms-shortcode-input {
+        font-size: 14px;
+    }
+    
+    .bms-category-shortcode {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .bms-shortcode-small {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}

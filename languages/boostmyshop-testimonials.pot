@@ -1,0 +1,77 @@
+# BoostMyShop Testimonials
+# Copyright (C) 2024 Hariharan Gandhimani
+# This file is distributed under the same license as the BoostMyShop Testimonials package.
+msgid ""
+msgstr ""
+"Project-Id-Version: BoostMyShop Testimonials 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.boostmyshop.com/\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+msgid "Testimonials"
+msgstr ""
+
+msgid "Testimonial"
+msgstr ""
+
+msgid "Add New Testimonial"
+msgstr ""
+
+msgid "Edit Testimonial"
+msgstr ""
+
+msgid "Rating"
+msgstr ""
+
+msgid "Review Text"
+msgstr ""
+
+msgid "Company Name"
+msgstr ""
+
+msgid "Client Position"
+msgstr ""
+
+msgid "Client Image"
+msgstr ""
+
+msgid "Upload Image"
+msgstr ""
+
+msgid "Remove Image"
+msgstr ""
+
+msgid "No testimonials found."
+msgstr ""
+
+msgid "Previous testimonial"
+msgstr ""
+
+msgid "Next testimonial"
+msgstr ""
+
+msgid "This is the first testimonial"
+msgstr ""
+
+msgid "This is the last testimonial"
+msgstr ""
+
+msgid "Read more"
+msgstr ""
+
+msgid "Read less"
+msgstr ""
+
+msgid "Previous testimonial"
+msgstr ""
+
+msgid "Next testimonial"
+msgstr ""
+
+msgid "Go to testimonial"
+msgstr ""
